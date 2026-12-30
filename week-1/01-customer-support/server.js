@@ -53,4 +53,7 @@ app.use((error, req, res, next) => {
 });
 
 const PORT = process.env.PORT || 8082;
-app.listen(PORT, () => console.log(`Customer support assistant: http://localhost:${PORT}`));
+app.listen(PORT, (error) => {
+  if (error) throw error; // for example: the port is already in use
+  console.log(`Customer support assistant: http://localhost:${PORT}`);
+});

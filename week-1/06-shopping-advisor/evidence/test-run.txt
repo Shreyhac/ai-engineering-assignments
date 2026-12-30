@@ -1,0 +1,73 @@
+===== 1. Price of one product =====
+Request: {"prompt":"What is the price of the MacBook Air?"}
+HTTP 200
+The price of the MacBook Air in our store is INR 90,000. It is currently in stock with 3 units available.
+
+===== 2. Laptops up to a price =====
+Request: {"prompt":"Which laptops do you have under or equal to INR 60,000?"}
+HTTP 200
+We have the following laptops under or equal to INR 60,000:
+
+- Lenovo IdeaPad: INR 45,000, 8GB RAM, in stock (8 left)
+- ASUS Vivobook: INR 55,000, 16GB RAM, in stock (5 left)
+- Dell Inspiron: INR 60,000, 16GB RAM, out of stock
+
+===== 3. Sold-out product =====
+Request: {"prompt":"Is the Dell Inspiron available?"}
+HTTP 200
+The Dell Inspiron is currently out of stock.
+
+===== 4. Budget and RAM =====
+Request: {"prompt":"I am a software engineering student looking for a laptop within 60000 with at least 16GB RAM. What should I buy from your store?"}
+HTTP 200
+We have two laptops that fit your criteria:
+
+- ASUS Vivobook: INR 55,000, 16GB RAM, in stock (5 left).
+- Dell Inspiron: INR 60,000, 16GB RAM, out of stock.
+
+Since you need it for software engineering and want to buy it now, I recommend the ASUS Vivobook. It is well within your budget and currently available in our store.
+
+===== 5. Comparison with online prices =====
+Request: {"prompt":"Compare your ASUS Vivobook with online prices."}
+HTTP 200
+Our store:
+- ASUS Vivobook: INR 55,000 (16GB RAM, in stock)
+
+Other shops (web search):
+- ASUS Vivobook 14 (X1407CA): INR 42,990, https://www.mobigyaan.com/asus-vivobook-laptops-m1407ka-m3407ka-x1504va-x1407ca-india
+- ASUS Vivobook 15 (X1504VAP-BQ1321WS): INR 52,990, https://www.cashify.in/asus-vivobook-laptops-price-list-best-models
+- ASUS Vivobook 15 (X1504VA-BQ323WS): INR 70,990, https://www.mobigyaan.com/asus-vivobook-laptops-m1407ka-m3407ka-x1504va-x1407ca-india
+
+Please note that these outside offers may be different versions or configurations, this is not an exact comparison, and web prices can change.
+
+===== 6. Laptop and accessories (bonus tool) =====
+Request: {"prompt":"I need a laptop and accessories within INR 60,000 in total. What do you suggest?"}
+HTTP 200
+For your budget of INR 60,000, I suggest the Lenovo IdeaPad laptop paired with the Logitech Mouse.
+
+Here are the details:
+- Lenovo IdeaPad (Laptop): INR 45,000, 8GB RAM, in stock
+- Logitech Mouse (Accessories): INR 1,500, in stock
+
+The total for this bundle is INR 46,500, which is well within your budget.
+
+===== 7. General question =====
+Request: {"prompt":"What is an operating system?"}
+HTTP 200
+An operating system is the main software that manages a computer's hardware and software resources. It provides common services for computer programs, handles memory allocation, manages storage, and acts as the interface between the user and the computer. Examples include Windows, macOS, and Linux.
+
+===== 8. Product that we do not sell =====
+Request: {"prompt":"How much is the iPhone 17 in your store?"}
+HTTP 200
+Our store does not sell the iPhone 17.
+
+===== 9. Empty prompt =====
+Request: {"prompt":" "}
+HTTP 400
+prompt is required (text, at most 1000 characters)
+
+===== 10. No prompt =====
+Request: {}
+HTTP 400
+prompt is required (text, at most 1000 characters)
+

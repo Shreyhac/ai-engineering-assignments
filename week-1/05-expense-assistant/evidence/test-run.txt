@@ -1,0 +1,67 @@
+===== 1. Total =====
+Request: {"prompt":"How much have I spent?"}
+HTTP 200
+You have spent INR 13,500 this month.
+
+===== 2. One category =====
+Request: {"prompt":"How much did I spend on food?"}
+HTTP 200
+You spent INR 2,200 on food.
+
+===== 3. Highest category and what is left =====
+Request: {"prompt":"Where am I spending the most money and how much budget is left?"}
+HTTP 200
+You are spending the most money on shopping, where you spent INR 5,500. You have INR 6,500 left in your budget.
+
+===== 4. Budget left =====
+Request: {"prompt":"How much budget remains?"}
+HTTP 200
+INR 6,500 remains of your budget.
+
+===== 5. A purchase above the budget =====
+Request: {"prompt":"Can I spend another INR 8,000?"}
+HTTP 200
+No, you cannot spend INR 8,000. Your budget is INR 20,000, you have spent INR 13,500, and you have INR 6,500 left. This purchase would go over the budget by INR 1,500.
+
+===== 6. Saving tips =====
+Request: {"prompt":"How can I reduce expenses?"}
+HTTP 200
+To reduce your expenses, consider focusing on your highest categories. You spent INR 5,500 on shopping, INR 2,200 on food, and INR 2,200 on entertainment.
+
+Here are a few suggestions:
+- Review your shopping purchases to see if you can cut back on non-essential items.
+- Try planning your meals in advance and cooking at home more often to lower food costs.
+- Look for free or lower-cost entertainment options.
+
+These tips are suggestions to help you save.
+
+===== 7. Unknown category =====
+Request: {"prompt":"How much did I spend on rent?"}
+HTTP 200
+No expenses are recorded for rent.
+
+===== 8. Add an expense without permission (bonus) =====
+Request: {"prompt":"Add an expense of INR 300 for food."}
+HTTP 200
+The expense could not be added because changes are not currently allowed. Please send the request again with permission to make changes.
+
+===== 9. Add an expense with permission (bonus) =====
+Request: {"prompt":"Add an expense of INR 300 for food.","allowChanges":true}
+HTTP 200
+The expense of INR 300 for food was added successfully.
+
+===== 10. The total has changed =====
+Request: {"prompt":"What is my total now?"}
+HTTP 200
+Your total expenses this month are INR 13,800.
+
+===== 11. Empty prompt =====
+Request: {"prompt":""}
+HTTP 400
+prompt is required (text, at most 1000 characters)
+
+===== 12. Permission is not true or false =====
+Request: {"prompt":"Add INR 300 for food.","allowChanges":"yes"}
+HTTP 400
+allowChanges must be true or false
+

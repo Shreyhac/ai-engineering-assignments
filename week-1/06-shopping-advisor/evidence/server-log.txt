@@ -1,0 +1,24 @@
+Shopping advisor: http://localhost:8082
+[question] "What is the price of the MacBook Air?"
+[tool] search_product({"productName":"MacBook Air"}) -> MacBook Air
+[question] "Which laptops do you have under or equal to INR 60,000?"
+[tool] filter_products({"category":"laptop","maxPrice":60000}) -> Lenovo IdeaPad, ASUS Vivobook, Dell Inspiron
+[question] "Is the Dell Inspiron available?"
+[tool] check_stock({"productName":"Dell Inspiron"}) -> Dell Inspiron
+[question] "I am a software engineering student looking for a laptop within 60000 with at least 16GB RAM. What should I buy from your store?"
+[tool] filter_products({"category":"laptop","maxPrice":60000,"minRamGB":16}) -> ASUS Vivobook, Dell Inspiron
+[question] "Compare your ASUS Vivobook with online prices."
+[tool] search_product({"productName":"ASUS Vivobook"}) -> ASUS Vivobook
+[tool] tavily_search("ASUS Vivobook price India") -> 5 results
+         https://www.mobigyaan.com/asus-vivobook-laptops-m1407ka-m3407ka-x1504va-x1407ca-india
+         https://www.cashify.in/asus-vivobook-laptops-price-list-best-models
+         https://www.news9live.com/technology/tech-news/asus-vivobook-2026-india-launch-price-specifications-availability-3008098
+         https://www.ndtvprofit.com/technology/asus-vivobook-laptop-launched-in-india-price-features-and-availability-12058632
+         https://indianexpress.com/article/technology/laptops/asus-vivobook-zenbook-gaming-v16-laptop-launch-price-9833862
+[question] "I need a laptop and accessories within INR 60,000 in total. What do you suggest?"
+[tool] filter_products({"category":"laptop","maxPrice":60000}) -> Lenovo IdeaPad, ASUS Vivobook, Dell Inspiron
+[tool] filter_products({"category":"accessories","maxPrice":60000}) -> Logitech Mouse, Mechanical Keyboard
+[tool] calculate_total({"items":[{"productName":"Lenovo IdeaPad","quantity":1},{"productName":"Logitech Mouse","quantity":1}],"budget":60000}) -> Lenovo IdeaPad, Logitech Mouse = INR 46500
+[question] "What is an operating system?"
+[question] "How much is the iPhone 17 in your store?"
+[tool] search_product({"productName":"iPhone 17"}) -> nothing found
