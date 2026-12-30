@@ -1,0 +1,5 @@
+MongoDB connected: studypilot
+StudyPilot API: http://localhost:55021
+[ai] plan for goal 6b34b8fd58678281f0f0ab5f: 5 days, 7.5 hours, 1151 characters
+[ai] plan for goal 6b34b8fd58678281f0f0ab5f: 5 days, 7.5 hours, 996 characters
+[ai] plan for goal 6b34b90c58678281f0f0ab61: 1 days, 1.5 hours, 379 characters

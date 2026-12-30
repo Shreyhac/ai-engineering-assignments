@@ -1,0 +1,10 @@
+MongoDB connected: interview-prep
+Interview practice API: http://localhost:55022
+[ai] interviewer: 5 questions for "Frontend Developer" (Intermediate), 459 characters
+[ai] interviewer: 3 questions for "Frontend Developer" (Beginner), 250 characters
+[ai] interviewer: 3 questions for "Frontend Developer" (Advanced), 344 characters
+[ai] evaluator (conceptual): "Frontend Developer" (Intermediate), 687 characters
+[ai] evaluator (conceptual): "Frontend Developer" (Intermediate), 709 characters
+[ai] evaluator (conceptual): "Frontend Developer" (Intermediate), 809 characters
+[ai] evaluator (conceptual): "Frontend Developer" (Intermediate), 544 characters
+[ai] evaluator (coding): "Frontend Developer" (Intermediate), 690 characters

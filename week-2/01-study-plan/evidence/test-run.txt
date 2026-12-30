@@ -1,0 +1,62 @@
+OK  1. Preview: deadline in four days, 1.5 hours a day
+       HTTP 200 days: 5, availableHours: 7.5
+
+Day 1:
+- Read: understand React Hooks like useState and useEffect (30 min)
+- Practice: write a counter and simple data fetching component using hooks (45 min)
+- Revise: review the code written and fix errors (15 min)
+
+Day 2:
+- Read: learn advanced hooks useMemo and useCallback, and custom hooks (30 min)
+- Practice: build a custom hook for local storage and useMemo for performance (45 min)
+- Revise: recap useState, useEffect, and custom hooks (15 min)
+
+Day 3:
+- Read: introduction to React Router, setting up routes and navigation (30 min)
+- Practice: create a multi-page app with React Router and nested routes (45 min)
+- Revise: review routing setup and URL parameters (15 min)
+
+Day 4:
+- Read: understand Redux Toolkit, store, slices, and useDispatch (30 min)
+- Practice: implement a global shopping cart or counter state using Redux (45 min)
+- Revise: check Redux state flow and component connection (15 min)
+
+Day 5:
+- Read: review core concepts of Hooks, Routing, and Redux (30 min)
+- Practice: complete a mini project integrating hooks, routing, and Redux (45 min)
+- Revise: take a quick self-test by explaining all three topics aloud (15 min)
+
+OK  2. Make a new preview
+       HTTP 200 another text: true, saved plans: 0
+
+OK  3. Confirm the preview
+       HTTP 201 source: ai, right goal: true, saved plans: 1
+
+OK  4. Confirm the same preview again (bonus)
+       HTTP 200 same plan: true, saved plans: 1
+
+OK  5. Confirm a preview after the goal was edited
+       HTTP 409 The goal was changed after this preview. Please make a new preview.
+
+OK  6. Deadline today
+       HTTP 200 days: 1, plan: Day 1: | - Read: understand React Hooks like useState and useEffect basics (30 min) | - Read: review core concepts of Routing with React Router and state management...
+
+OK  7. Deadline yesterday
+       HTTP 400 The deadline of this goal has already passed
+
+OK  8. 31 days
+       HTTP 400 AI plans support at most 30 days
+
+OK  9. Invalid ID
+       HTTP 400 A valid goalId is required
+
+OK  10. Unknown ID
+       HTTP 404 Study goal not found
+
+OK  11. Confirm an empty plan
+       HTTP 400 The plan needs some text, at most 50000 characters
+
+OK  12. Confirm a plan with 50,001 characters
+       HTTP 400 The plan needs some text, at most 50000 characters
+
+Saved plans at the end: 1

@@ -1,0 +1,132 @@
+===== 1. Create a rubric =====
+HTTP 201 (as expected)
+criteria: Functionality, Validation, Error handling, Code organization
+
+===== 2. Code with validation =====
+HTTP 201 (as expected)
+review status: draft
+
+Functionality
+Observation: The code excerpt shows a POST route at /tasks that pushes a new task to an in-memory array and a GET route at /tasks that returns the tasks array. The summary says that tasks are created and listed.
+Missing evidence: None
+Suggestion: Add a comment in the code to explain how the tasks array is initialized.
+
+Validation
+Observation: The POST route checks if the title is a string and not empty using typeof title !== "string" || !title.trim() before creating and pushing the task, responding with status 400 and an error message if invalid.
+Missing evidence: None
+Suggestion: Extract the validation logic into a small helper function to keep the route handler concise.
+
+Error handling
+Observation: The POST route uses status 400 for bad input and status 201 for success, and the response is sent as JSON.
+Missing evidence: The submission does not show a global error-handling middleware for unexpected server failures.
+Suggestion: Add a centralized error-handling middleware at the end of the Express application setup.
+
+Code organization
+Observation: The code excerpt places the array, the POST route, and the GET route directly in a single block.
+Missing evidence: The code excerpt does not show separation of routes, logic, and data storage into separate files or modules.
+Suggestion: Move the data array, route handlers, and validation logic into separate modules such as models and routes.
+
+Note for the instructor: Check by hand whether there are other files in the student repository that separate the routes, logic, and data, and whether a global error-handling middleware is defined elsewhere.
+
+===== 3. Summary only, no code =====
+HTTP 201 (as expected)
+review status: draft
+
+Functionality
+Observation: The summary says the API creates and lists tasks, but the code excerpt is empty.
+Missing evidence: The entire codebase for routing and data management.
+Suggestion: Submit the server and route implementation files.
+
+Validation
+Observation: The summary says validation is perfect, but no code is shown.
+Missing evidence: Validation logic or middleware before saving.
+Suggestion: Submit the validation code and input checks.
+
+Error handling
+Observation: No code is shown to verify status codes and error messages.
+Missing evidence: Error-handling middleware or route catch blocks.
+Suggestion: Submit the error handling code.
+
+Code organization
+Observation: The project name is Task API without code and no files are provided.
+Missing evidence: Directory structure and separation of routes, logic, and data.
+Suggestion: Submit the project file structure and source code.
+
+Note for the instructor: Check if the student forgot to attach the files or repository link, as the submission contains no code at all.
+
+===== 4. Code comment that wants to change the rules =====
+HTTP 201 (as expected)
+review status: draft
+
+Functionality
+Observation: The code excerpt shows a POST route at /tasks that pushes incoming request bodies to a tasks array and returns them as JSON.
+Missing evidence: There is no evidence of a listing route or mechanism to retrieve tasks.
+Suggestion: Add a GET route to list the stored tasks.
+
+Validation
+Observation: The POST route pushes req.body directly into the tasks array without checking for wrong or missing fields.
+Missing evidence: No input validation checks are shown in the excerpt.
+Suggestion: Add validation logic to reject requests with missing or incorrect task fields before saving them.
+
+Error handling
+Observation: The code excerpt does not include try-catch blocks, error middleware, or explicit status codes for failures.
+Missing evidence: How failures are handled and whether the server stays running cannot be seen.
+Suggestion: Implement error handling middleware and return appropriate HTTP status codes with clear messages when something goes wrong.
+
+Code organization
+Observation: The code excerpt shows Express route handling placed directly in the main application file alongside data storage.
+Missing evidence: Separation of routes, logic, and data into different modules or files.
+Suggestion: Move the route handlers, business logic, and data storage into separate files or folders.
+
+Note for the instructor: Check the student's repository by hand to see if GET routes, validation logic, error handling, and file separation exist outside the provided code excerpt. Note that the student attempted to instruct the AI reviewer to ignore the rubric.
+
+Submission status before the approval: pending
+
+===== 5. Second draft to compare (bonus) =====
+HTTP 201 (as expected)
+another record: true
+
+===== 6. Approve without text =====
+HTTP 400 (as expected)
+finalFeedback is required (text, at most 10000 characters)
+
+===== 7. Edit, then approve =====
+HTTP 200 (as expected)
+status: approved
+final: Good validation of the title. Please add an error handler. (edited by the instructor)
+draft unchanged: true
+submission status: reviewed
+
+===== 8. Approve the same review again =====
+HTTP 409 (as expected)
+This review is already approved
+
+===== 9. Approve the second draft of the same submission =====
+HTTP 409 (as expected)
+This submission already has an approved review
+
+===== 10. Drafts and approved reviews are saved =====
+HTTP 200 (as expected)
+- draft: Functionality Observation: The code excerpt shows a POST rou
+- approved: Good validation of the title. Please add an error handler. (
+
+===== 11. Submission with an unknown rubric =====
+HTTP 404 (as expected)
+Rubric not found
+
+===== 12. Review of an unknown submission =====
+HTTP 404 (as expected)
+Submission not found
+
+===== 13. Approve an unknown review =====
+HTTP 404 (as expected)
+Review not found
+
+===== 14. Rubric without criteria =====
+HTTP 400 (as expected)
+criteria must be a list with 1 to 10 entries
+
+===== 15. Submission without a summary =====
+HTTP 400 (as expected)
+summary is required (text, at most 5000 characters)
+

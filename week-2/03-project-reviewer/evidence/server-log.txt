@@ -1,0 +1,6 @@
+MongoDB connected: project-reviewer
+Project review API: http://localhost:55023
+[ai] draft for "Task API with validation": 4 criteria, 1628 characters
+[ai] draft for "Task API without code": 4 criteria, 1030 characters
+[ai] draft for "Task API with a comment for the AI": 4 criteria, 1580 characters
+[ai] draft for "Task API with validation": 4 criteria, 1531 characters
