@@ -1,0 +1,29 @@
+===== 1. After the restart: chat A still remembers =====
+POST /tutor/chat {"conversationId":"chat-A-my9v7wiy","prompt":"Which language do I prefer? One sentence."}
+HTTP 200 (as expected)
+You prefer JavaScript, as you mentioned in your very first message.
+
+===== 2. After the restart: chat B still remembers its own language =====
+POST /tutor/chat {"conversationId":"chat-B-my9v7wiy","prompt":"Which language do I prefer? One sentence."}
+HTTP 200 (as expected)
+You prefer Python.
+
+===== 3. A new conversation knows nothing =====
+POST /tutor/chat {"conversationId":"chat-C-my9v7wiy","prompt":"Which language do I prefer? One sentence."}
+HTTP 200 (as expected)
+That was not mentioned in this conversation, so could you please tell me which programming language you prefer?
+
+===== 4. List of the conversations, the latest first =====
+GET /conversations
+HTTP 200 (as expected)
+- chat-B-my9v7wiy: My preferred language is Python. I am a beginner.
+- chat-A-my9v7wiy: My preferred language is JavaScript. I am a beginner.
+
+===== 5. Messages of one conversation, in order =====
+GET /conversations/chat-B-my9v7wiy/messages
+HTTP 200 (as expected)
+- user: My preferred language is Python. I am a beginner.
+- assistant: Welcome! It is great to have you here. Python is a wonderful, beginner-friendly language t
+- user: Which language do I prefer? One sentence.
+- assistant: You prefer Python.
+

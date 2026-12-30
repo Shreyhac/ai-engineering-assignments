@@ -1,0 +1,22 @@
+conversations
+  {"_id":"chat-A-my9v7wiy","__v":0,"createdAt":"2026-12-30T08:20:43.428Z","title":"My preferred language is JavaScript. I am a beginner.","updatedAt":"2026-12-30T08:21:27.837Z"}
+  {"_id":"chat-B-my9v7wiy","__v":0,"createdAt":"2026-12-30T08:20:58.427Z","title":"My preferred language is Python. I am a beginner.","updatedAt":"2026-12-30T08:21:29.364Z"}
+  {"_id":"chat-C-my9v7wiy","__v":0,"createdAt":"2026-12-30T08:21:30.709Z","title":"Which language do I prefer? One sentence.","updatedAt":"2026-12-30T08:21:30.709Z"}
+
+messages (long texts shortened)
+  {"_id":"6b34bedbbbbc7eb826a2e45d","conversationId":"chat-A-my9v7wiy","role":"user","content":"My preferred language is JavaScript. I am a beginner.","createdAt":"2026-12-30T08:20:43.435Z"}
+  {"_id":"6b34bedbbbbc7eb826a2e45e","conversationId":"chat-A-my9v7wiy","role":"assistant","content":"Welcome! It is great to have you here. Learning JavaScript a","createdAt":"2026-12-30T08:20:43.435Z"}
+  {"_id":"6b34bef8bbbc7eb826a2e461","conversationId":"chat-A-my9v7wiy","role":"user","content":"Which language do I prefer? One sentence.","createdAt":"2026-12-30T08:21:12.246Z"}
+  {"_id":"6b34bef8bbbc7eb826a2e462","conversationId":"chat-A-my9v7wiy","role":"assistant","content":"You prefer JavaScript.","createdAt":"2026-12-30T08:21:12.246Z"}
+  {"_id":"6b34bf070a1256933cca9a6e","conversationId":"chat-A-my9v7wiy","role":"user","content":"Which language do I prefer? One sentence.","createdAt":"2026-12-30T08:21:27.846Z"}
+  {"_id":"6b34bf070a1256933cca9a6f","conversationId":"chat-A-my9v7wiy","role":"assistant","content":"You prefer JavaScript, as you mentioned in your very first m","createdAt":"2026-12-30T08:21:27.846Z"}
+  {"_id":"6b34beeabbbc7eb826a2e45f","conversationId":"chat-B-my9v7wiy","role":"user","content":"My preferred language is Python. I am a beginner.","createdAt":"2026-12-30T08:20:58.431Z"}
+  {"_id":"6b34beeabbbc7eb826a2e460","conversationId":"chat-B-my9v7wiy","role":"assistant","content":"Welcome! It is great to have you here. Python is a wonderful","createdAt":"2026-12-30T08:20:58.431Z"}
+  {"_id":"6b34bf090a1256933cca9a70","conversationId":"chat-B-my9v7wiy","role":"user","content":"Which language do I prefer? One sentence.","createdAt":"2026-12-30T08:21:29.366Z"}
+  {"_id":"6b34bf090a1256933cca9a71","conversationId":"chat-B-my9v7wiy","role":"assistant","content":"You prefer Python.","createdAt":"2026-12-30T08:21:29.366Z"}
+  {"_id":"6b34bf0a0a1256933cca9a72","conversationId":"chat-C-my9v7wiy","role":"user","content":"Which language do I prefer? One sentence.","createdAt":"2026-12-30T08:21:30.711Z"}
+  {"_id":"6b34bf0a0a1256933cca9a73","conversationId":"chat-C-my9v7wiy","role":"assistant","content":"That was not mentioned in this conversation, so could you pl","createdAt":"2026-12-30T08:21:30.711Z"}
+
+indexes of messages
+  {"_id":1}
+  {"conversationId":1,"createdAt":1,"_id":1}

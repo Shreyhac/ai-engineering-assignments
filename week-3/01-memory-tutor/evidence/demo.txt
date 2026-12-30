@@ -1,0 +1,59 @@
+========== STAGE 1: no memory ==========
+
+chat-A, sent to the model:
+   system    (tutor rules)
+   user      My preferred language is JavaScript. Answer with OK.
+chat-A, answer: OK.
+
+chat-A, sent to the model:
+   system    (tutor rules)
+   user      Which language do I prefer? Answer in one sentence.
+chat-A, answer: We haven't talked about your preferred programming language yet in this conversation, so could you please tell me which one you like to use?
+
+chat-B, sent to the model:
+   system    (tutor rules)
+   user      Which language do I prefer? Answer in one sentence.
+chat-B, answer: We have not discussed your preferred programming language yet in this conversation, so please let me know which one you like to use!
+
+========== STAGE 2: one array for everybody ==========
+
+chat-A, sent to the model:
+   system    (tutor rules)
+   user      My preferred language is JavaScript. Answer with OK.
+chat-A, answer: OK
+
+chat-A, sent to the model:
+   system    (tutor rules)
+   user      My preferred language is JavaScript. Answer with OK.
+   assistant OK
+   user      Which language do I prefer? Answer in one sentence.
+chat-A, answer: You prefer JavaScript, as you mentioned in your earlier message.
+
+chat-B, sent to the model:
+   system    (tutor rules)
+   user      My preferred language is JavaScript. Answer with OK.
+   assistant OK
+   user      Which language do I prefer? Answer in one sentence.
+   assistant You prefer JavaScript, as you mentioned in your earlier message.
+   user      Which language do I prefer? Answer in one sentence.
+chat-B, answer: You prefer JavaScript, which you mentioned in our first message.
+
+========== STAGE 3: one array for each conversation ID ==========
+
+chat-A, sent to the model:
+   system    (tutor rules)
+   user      My preferred language is JavaScript. Answer with OK.
+chat-A, answer: OK. Let us keep practicing JavaScript together! What would you like to explore next?
+
+chat-A, sent to the model:
+   system    (tutor rules)
+   user      My preferred language is JavaScript. Answer with OK.
+   assistant OK. Let us keep practicing JavaScript together! What would you like to explore next?
+   user      Which language do I prefer? Answer in one sentence.
+chat-A, answer: You prefer JavaScript, which we are using for our coding practice.
+
+chat-B, sent to the model:
+   system    (tutor rules)
+   user      Which language do I prefer? Answer in one sentence.
+chat-B, answer: You have not mentioned your preferred programming language yet in our conversation.
+

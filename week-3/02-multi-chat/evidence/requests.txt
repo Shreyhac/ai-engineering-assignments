@@ -1,0 +1,8 @@
+1. POST /api/tutor/chat
+   {"conversationId":"e4e84a6b-fa5a-4ade-be07-4b8d1ec1f4a9","prompt":"My preferred language is JavaScript. Explain closures with a small example."}
+2. POST /api/tutor/chat
+   {"conversationId":"e4e84a6b-fa5a-4ade-be07-4b8d1ec1f4a9","prompt":"Explain the previous example again, but simpler."}
+3. POST /api/tutor/chat
+   {"conversationId":"7c4d45a3-4f89-483d-a157-2af272f3aa83","prompt":"Which language do I prefer?"}
+4. POST /api/tutor/chat
+   {"conversationId":"e4e84a6b-fa5a-4ade-be07-4b8d1ec1f4a9","prompt":"Which language do I prefer?"}

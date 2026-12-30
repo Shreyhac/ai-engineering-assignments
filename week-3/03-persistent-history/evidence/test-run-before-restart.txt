@@ -1,0 +1,60 @@
+===== 1. Chat A learns something =====
+POST /tutor/chat {"conversationId":"chat-A-my9v7wiy","prompt":"My preferred language is JavaScript. I am a beginner."}
+HTTP 200 (as expected)
+Welcome! It is great to have you here. Learning JavaScript as a beginner is a fun and exciting journey. 
+
+Since you are just starting out, a good first step is learning how to display a message on the screen. We can use `console.log` for this. It is like telling the computer to print out a note for us to read.
+
+Here is a small example:
+
+console.log("Hello, world!");
+
+Whenever you are ready, let me know what you would like to explore next, like variables or math!
+
+===== 2. Chat B learns something else =====
+POST /tutor/chat {"conversationId":"chat-B-my9v7wiy","prompt":"My preferred language is Python. I am a beginner."}
+HTTP 200 (as expected)
+Welcome! It is great to have you here. Python is a wonderful, beginner-friendly language to start with because it reads a lot like plain English. 
+
+Whenever you are ready, feel free to ask a coding question, and we can write some simple programs together!
+
+===== 3. Chat A remembers =====
+POST /tutor/chat {"conversationId":"chat-A-my9v7wiy","prompt":"Which language do I prefer? One sentence."}
+HTTP 200 (as expected)
+You prefer JavaScript.
+
+===== 4. List of the conversations, the latest first =====
+GET /conversations
+HTTP 200 (as expected)
+- chat-A-my9v7wiy: My preferred language is JavaScript. I am a beginner.
+- chat-B-my9v7wiy: My preferred language is Python. I am a beginner.
+
+===== 5. Messages of one conversation, in order =====
+GET /conversations/chat-A-my9v7wiy/messages
+HTTP 200 (as expected)
+- user: My preferred language is JavaScript. I am a beginner.
+- assistant: Welcome! It is great to have you here. Learning JavaScript as a beginner is a fun and exci
+- user: Which language do I prefer? One sentence.
+- assistant: You prefer JavaScript.
+
+===== 6. Unknown conversation =====
+GET /conversations/unknown-my9v7wiy/messages
+HTTP 404 (as expected)
+Conversation not found
+
+===== 7. ID with a wrong character =====
+GET /conversations/a.b/messages
+HTTP 400 (as expected)
+The conversation ID needs 1 to 100 letters, digits, hyphens or underscores
+
+===== 8. Empty prompt =====
+POST /tutor/chat {"conversationId":"chat-A-my9v7wiy","prompt":" "}
+HTTP 400 (as expected)
+prompt is required (text, at most 4000 characters)
+
+===== 9. No ID =====
+POST /tutor/chat {"prompt":"Hello"}
+HTTP 400 (as expected)
+The conversation ID needs 1 to 100 letters, digits, hyphens or underscores
+
+Now restart the server and run: npm run test:api -- my9v7wiy

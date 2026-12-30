@@ -1,0 +1,9 @@
+Coding tutor (memory: map): http://localhost:55031
+[ai] chat-A-1798618639377: rules + 0 old messages + 1 new question
+[ai] chat-B-1798618639377: rules + 0 old messages + 1 new question
+[ai] chat-A-1798618639377: rules + 2 old messages + 1 new question
+[ai] chat-B-1798618639377: rules + 2 old messages + 1 new question
+[ai] chat-A-1798618639377: rules + 4 old messages + 1 new question
+[ai] chat-A-1798618639377: rules + 6 old messages + 1 new question
+[ai] chat-A-1798618639377: rules + 0 old messages + 1 new question
+[ai] chat-B-1798618639377: rules + 4 old messages + 1 new question

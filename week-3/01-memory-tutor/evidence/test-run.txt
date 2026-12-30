@@ -1,0 +1,91 @@
+===== 1. Chat A learns something =====
+Request: {"conversationId":"chat-A-1798618639377","prompt":"My preferred language is JavaScript. I am a beginner."}
+HTTP 200
+Welcome! It is great to have you here. JavaScript is a wonderful language to start with, especially since you can use it to build interactive websites and fun projects. 
+
+Since you are a beginner, we can take things one step at a time. What would you like to learn first? We could look at how to store information using variables, how to make decisions in your code, or how to repeat tasks. Just let me know what sounds good to you!
+
+===== 2. Chat B learns something else =====
+Request: {"conversationId":"chat-B-1798618639377","prompt":"My preferred language is Python. I am a beginner."}
+HTTP 200
+Welcome! It is great to have you here. Python is a wonderful and friendly language to start with, especially for beginners. Since you are just beginning, do you have a specific coding question today, or would you like to write your very first program together?
+
+===== 3. Chat A remembers =====
+Request: {"conversationId":"chat-A-1798618639377","prompt":"Which language do I prefer? One sentence."}
+HTTP 200
+You prefer JavaScript, as you mentioned when we first started chatting.
+
+===== 4. Chat B remembers its own language =====
+Request: {"conversationId":"chat-B-1798618639377","prompt":"Which language do I prefer? One sentence."}
+HTTP 200
+You prefer Python, as you mentioned earlier!
+
+===== 5. An example =====
+Request: {"conversationId":"chat-A-1798618639377","prompt":"Explain closures with a small example."}
+HTTP 200
+A closure is just a function that remembers and can use the variables from outside its own little block, even after the outer function has finished running. It is like a backpack the inner function carries around with it.
+
+Here is a small example:
+
+function makeCounter() {
+  let count = 0;
+  return function() {
+    count++;
+    return count;
+  };
+}
+
+const counter = makeCounter();
+console.log(counter()); // 1
+console.log(counter()); // 2
+
+Here, the inner function remembers the count variable even though makeCounter is done.
+
+===== 6. A follow-up about this example =====
+Request: {"conversationId":"chat-A-1798618639377","prompt":"Explain the previous example again, but simpler."}
+HTTP 200
+Think of the previous example as a tiny locked box with a counter inside. The outer function creates the box and puts the count inside. When you call makeCounter, it hands you a key—which is the inner function. Even though the outer box is closed and done, the key still lets you peek inside and add one to the count every time you use it. 
+
+Here is that code again:
+
+function makeCounter() {
+  let count = 0;
+  return function() {
+    count++;
+    return count;
+  };
+}
+
+const counter = makeCounter();
+console.log(counter()); 
+
+Every time you run counter(), it remembers the previous number and goes up by one!
+
+===== 7. Clear chat A =====
+HTTP 204
+
+===== 8. Chat A is empty now =====
+Request: {"conversationId":"chat-A-1798618639377","prompt":"Which language do I prefer? One sentence."}
+HTTP 200
+That was not mentioned in this conversation, so could you please tell me which programming language you prefer?
+
+===== 9. Chat B still remembers =====
+Request: {"conversationId":"chat-B-1798618639377","prompt":"Which language do I prefer? One sentence."}
+HTTP 200
+You told me earlier that your preferred language is Python.
+
+===== 10. No ID =====
+Request: {"prompt":"Hello"}
+HTTP 400
+conversationId needs 1 to 100 letters, digits, hyphens or underscores
+
+===== 11. ID with a space =====
+Request: {"conversationId":"chat A","prompt":"Hello"}
+HTTP 400
+conversationId needs 1 to 100 letters, digits, hyphens or underscores
+
+===== 12. Empty prompt =====
+Request: {"conversationId":"chat-A-1798618639377","prompt":"  "}
+HTTP 400
+prompt is required (text, at most 4000 characters)
+

@@ -1,0 +1,19 @@
+{
+  "name": "memory-tutor",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "start:stateless": "MEMORY=stateless node index.js",
+    "start:array": "MEMORY=array node index.js",
+    "demo": "node demo.js",
+    "test": "node --test memory.test.js",
+    "test:api": "node test-requests.js"
+  },
+  "dependencies": {
+    "@langchain/core": "^1.5.7",
+    "@langchain/google-genai": "^2.3.8",
+    "dotenv": "^17.0.0",
+    "express": "^5.1.0"
+  }
+}
