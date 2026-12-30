@@ -1,0 +1,38 @@
+Career research assistant: http://localhost:8082
+[search] "Backend Developer fresher job openings India 2026" -> 5 results
+         https://hirastra.com/backend-developer-jobs
+         https://jobspipe.dev/jobs/backend-developer/india
+         https://www.nextknock.in/jobs/role/backend-developer/fresher
+         https://www.landed.jobs/jobs/backend-developer-jobs-for-freshers
+         https://www.cloudvyn.com/jobs/backend-developer
+[search] "Frontend Developer fresher job openings India 2026" -> 5 results
+         https://hirastra.com/frontend-developer-jobs
+         https://studojo.com/reports/frontend-developer-jobs-for-freshers-india-2026
+         https://www.nextknock.in/jobs/role/frontend-developer/fresher
+         https://myinternships.in/fresher-jobs/frontend-developer-fresher-jobs
+         https://fresheronly.com/fresher-jobs-requiring-css-in-pan-india
+[search] "AI Engineer entry level required skills India 2026" -> 5 results
+         https://academy.kspl.tech/skills/ai-engineer
+         https://www.3university.io/learn/how-to-become-an-ai-engineer
+         https://brototype-malayalam.medium.com/ai-skills-every-entry-level-developer-needs-in-india-in-2026-7f2e901ab393
+         https://aicertifications.technovalley.org/blog/how-to-become-an-ai-engineer-in-india-2026
+         https://softcrayons.com/blog/how-to-become-an-ai-engineer-in-india
+[search] (no query) -> failed: Error invoking tool 'tavily_search' with kwargs {"queries":["Backend Developer e
+[search] "Backend Developer entry level job openings Berlin 2026" -> 5 results
+         https://www.stepstone.de/jobs/junior-backend-developer/in-berlin
+         https://www.stepstone.de/jobs/backend-developer/in-berlin?action=facet_selected%3BworkFromHome%3B1&wfh=1
+         https://de.indeed.com/q-junior-backend-developer-l-berlin-jobs.html
+         https://www.stepstone.de/jobs/backend-software-developer/in-berlin
+         https://www.metaintro.com/jobs/backend-engineer/locations/berlin-germany
+[search] "Backend Developer required skills Germany 2026" -> 5 results
+         https://nexatalent.de/blog/backend-developer-gehalt-deutschland-2026
+         https://airesume.guru/de/lebenslauf-kompetenzen/backend-entwickler
+         https://blog.sputnik.io/most-in-demand-backend-skills-2026
+         https://www.glassdoor.com/Job/germany-backend-developer-jobs-SRCH_IL.0,7_IN96_KO8,25.htm
+         https://jobrise.io/en/blog/backend-developer-jobs-berlin-2026-application-guide
+[search] "Backend Developer entry level required skills India 2026" -> 5 results
+         https://www.latecomers.in/career-guide/backend-developer-india
+         https://myinternships.in/it-jobs/backend-developer-jobs-in-india
+         https://staffoutsourcing.in/blog/hire-a-remote-backend-developer-from-india
+         https://academy.kspl.tech/skills
+         https://insideedge.club/roadmaps/backend-developer

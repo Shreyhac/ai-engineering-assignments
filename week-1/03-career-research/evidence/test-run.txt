@@ -1,0 +1,193 @@
+===== 1. Backend role, Node.js skills =====
+Request: {"targetRole":"Backend Developer","currentSkills":["JavaScript","Node.js","Express","MongoDB"],"experienceLevel":"Fresher","location":"India"}
+HTTP 200
+Market requirements
+- Node.js [https://hirastra.com/backend-developer-jobs]
+- TypeScript [https://hirastra.com/backend-developer-jobs]
+- SQL [https://hirastra.com/backend-developer-jobs]
+- API design [https://www.cloudvyn.com/jobs/backend-developer]
+- PostgreSQL [https://www.cloudvyn.com/jobs/backend-developer]
+These search results represent a small sample of active listings and do not reflect the entire job market.
+
+Your strengths
+- JavaScript
+- Node.js
+- Express
+- MongoDB
+
+Skill gaps
+- TypeScript, because modern Node.js codebases heavily rely on static typing for maintainability and safety.
+- SQL and relational databases like PostgreSQL, since many enterprise backends require relational data management alongside NoSQL.
+- API design and documentation principles, to ensure secure, scalable, and standardized endpoint communication.
+- Testing frameworks like Jest or Mocha, because automated testing is standard industry practice for freshers.
+
+Roadmap
+- Week 1: TypeScript basics, migrating a simple Express route from JavaScript to typed TypeScript.
+- Week 2: Relational databases, installing PostgreSQL and designing normalized tables for a sample application.
+- Week 3: Advanced Express architecture, implementing middleware, error handling, input validation, and API documentation.
+- Week 4: Testing and deployment, writing unit tests with Jest and deploying a containerized backend service.
+
+Projects
+- A RESTful task management microservice built with Node.js, Express, TypeScript, and PostgreSQL featuring JWT authentication and request validation.
+- An inventory tracking API utilizing MongoDB and Mongoose with comprehensive test coverage written in Jest and automated API documentation using Swagger.
+
+Sources
+- https://hirastra.com/backend-developer-jobs
+- https://www.cloudvyn.com/jobs/backend-developer
+
+===== 2. Frontend role, React skills =====
+Request: {"targetRole":"Frontend Developer","currentSkills":["HTML","CSS","JavaScript","React"],"experienceLevel":"Fresher","location":"India"}
+HTTP 200
+1. Market requirements
+- JavaScript [https://studojo.com/reports/frontend-developer-jobs-for-freshers-india-2026]
+- React [https://studojo.com/reports/frontend-developer-jobs-for-freshers-india-2026]
+- HTML [https://myinternships.in/fresher-jobs/frontend-developer-fresher-jobs]
+- CSS [https://myinternships.in/fresher-jobs/frontend-developer-fresher-jobs]
+These findings come from a small sample of active listings and do not represent the whole job market.
+
+2. Your strengths
+- HTML
+- CSS
+- JavaScript
+- React
+
+3. Skill gaps
+- Version Control (Git/GitHub): Essential for code management and team collaboration in any software role.
+- State Management (Redux Toolkit or Context API): Needed for handling complex data flow in larger React applications.
+- Responsive Design & Tailwind CSS: Modern job openings heavily favor utility-first CSS frameworks and mobile-first layouts.
+
+4. Roadmap
+- Week 1: Learn Git and GitHub basics, and build a personal portfolio landing page using semantic HTML and CSS.
+- Week 2: Practice advanced JavaScript concepts (ES6+, async/await, array methods) and build an interactive weather app using a public API.
+- Week 3: Master React fundamentals (hooks, routing, component lifecycle) by building a task management dashboard with local storage.
+- Week 4: Integrate Tailwind CSS and basic state management into your projects, and polish your GitHub repository documentation.
+
+5. Projects
+- E-Commerce Product Catalog: A React-based web app featuring product filtering, search functionality, a shopping cart, and responsive Tailwind styling.
+- Interactive Recipe Finder: A React application that fetches recipes from an external API, allows users to bookmark favorites, and implements routing for detailed views.
+
+6. Sources
+- https://studojo.com/reports/frontend-developer-jobs-for-freshers-india-2026
+- https://myinternships.in/fresher-jobs/frontend-developer-fresher-jobs
+
+===== 3. AI Engineer without any skills =====
+Request: {"targetRole":"AI Engineer","currentSkills":[],"experienceLevel":"Fresher","location":"India"}
+HTTP 200
+Market requirements
+- Python programming and software engineering fundamentals [https://academy.kspl.tech/skills/ai-engineer]
+- Frontier LLM API integration such as OpenAI, Anthropic Claude, and Google Gemini [https://academy.kspl.tech/skills/ai-engineer]
+- Retrieval-Augmented Generation (RAG) architecture and vector stores [https://academy.kspl.tech/skills/ai-engineer]
+- Agent patterns, tool use, and framework orchestration using tools like LangChain or LangGraph [https://academy.kspl.tech/skills/ai-engineer]
+- Guardrails, safety, and evaluation harnesses for LLM applications [https://academy.kspl.tech/skills/ai-engineer]
+Note: These requirements are drawn from a limited set of recent hiring guides and do not represent the entire national job market.
+
+Your strengths
+- This is a fresh start with no current programming or AI skills recorded.
+
+Skill gaps
+- Core Python programming: Missing because it is the fundamental language required to write and structure any AI application.
+- LLM API integration and prompt engineering: Missing because modern AI engineering relies heavily on connecting applications to external frontier models.
+- RAG and vector database usage: Missing because building knowledge-retrieval systems is a core expectation for entry-level roles.
+- Basic agent orchestration and evaluation: Missing because employers require the ability to build multi-step workflows and test model outputs.
+
+Roadmap
+- Week 1: Learn Python basics, data structures, and basic script writing. Build a small command-line task automation script.
+- Week 2: Learn how to consume REST APIs and integrate the OpenAI or Gemini API in Python. Build a simple interactive command-line chatbot.
+- Week 3: Learn basic RAG concepts, text chunking, embeddings, and vector storage. Build a local document Q&A tool using a vector store.
+- Week 4: Learn basic agent patterns and prompt engineering guardrails. Build a simple multi-step tool-using assistant script.
+
+Projects
+- Local Document Q&A Assistant: A Python application that ingests a set of text files, stores embeddings locally, and answers user questions referencing those specific documents.
+- Tool-Enabled CLI Research Agent: A Python script that takes a user query, uses an LLM API combined with a search or calculation tool, and outputs a structured summary report.
+
+Sources
+- https://academy.kspl.tech/skills/ai-engineer
+
+===== 4. Another location =====
+Request: {"targetRole":"Backend Developer","currentSkills":["JavaScript","Node.js","Express","MongoDB"],"experienceLevel":"Fresher","location":"Berlin, Germany"}
+HTTP 200
+1. Market requirements
+- Python https://blog.sputnik.io/most-in-demand-backend-skills-2026
+- Java https://blog.sputnik.io/most-in-demand-backend-skills-2026
+- AWS https://blog.sputnik.io/most-in-demand-backend-skills-2026
+- Kubernetes https://blog.sputnik.io/most-in-demand-backend-skills-2026
+- PostgreSQL https://blog.sputnik.io/most-in-demand-backend-skills-2026
+- Microservices https://blog.sputnik.io/most-in-demand-backend-skills-2026
+These few search results are not the whole job market.
+
+2. Your strengths
+- JavaScript
+- Node.js
+- Express
+- MongoDB
+
+3. Skill gaps
+- TypeScript, because modern Berlin Node.js roles expect typed code instead of plain JavaScript.
+- Docker and containerization, because backend deployment requires environment consistency.
+- Relational databases (PostgreSQL), because many German engineering teams prefer structured SQL over NoSQL.
+- Cloud deployment basics (AWS), because junior developers must know how to host services.
+
+4. Roadmap
+- Week 1: Learn TypeScript fundamentals and migrate basic Express routes to typed interfaces.
+- Week 2: Learn PostgreSQL and replace MongoDB with a relational schema and queries.
+- Week 3: Containerize the Express and PostgreSQL application using Docker and Docker Compose.
+- Week 4: Add basic unit tests, structured logging, and deploy the containerized service.
+
+5. Projects
+- A GDPR-compliant user management REST API using Express, TypeScript, and PostgreSQL with proper schema migrations and input validation.
+- A containerized inventory tracking microservice featuring Docker setup, environment configuration, and automated test coverage.
+
+6. Sources
+- https://blog.sputnik.io/most-in-demand-backend-skills-2026
+
+===== 5. Two weeks only (bonus) =====
+Request: {"targetRole":"Backend Developer","currentSkills":["JavaScript","Node.js","Express","MongoDB"],"experienceLevel":"Fresher","location":"India","weeksAvailable":2}
+HTTP 200
+1. Market requirements
+- Node.js and Express server-side development [https://staffoutsourcing.in/blog/hire-a-remote-backend-developer-from-india]
+- REST APIs design and implementation [https://www.latecomers.in/career-guide/backend-developer-india]
+- Databases including NoSQL like MongoDB and SQL like PostgreSQL [https://www.latecomers.in/career-guide/backend-developer-india]
+- Authentication and authorization workflows [https://academy.kspl.tech/skills]
+- Version control using Git [https://www.latecomers.in/career-guide/backend-developer-india]
+- These search results offer a narrow sample of the wider backend job market.
+
+2. Your strengths
+- JavaScript proficiency
+- Node.js runtime experience
+- Express framework knowledge
+- MongoDB database handling
+
+3. Skill gaps
+- SQL database management, as relational data structures are crucial for complex application requirements.
+- REST API security and authentication implementation, to protect endpoints against unauthorized access.
+- Git and version control workflows, necessary for collaborative team environments.
+- Caching strategies with Redis, frequently requested for performance optimization in modern backend roles.
+
+4. Roadmap
+- Week 1: Git and REST API Security. Build a secure Express API with JWT authentication and push it to GitHub.
+- Week 2: SQL and Caching Basics. Integrate PostgreSQL alongside MongoDB and add basic Redis caching to an existing project.
+
+5. Projects
+- Role-Based Access Control API: Build an Express and MongoDB/PostgreSQL backend featuring JWT authentication, role management, and secure route protection.
+- High-Performance E-commerce Catalog: Develop an API that uses Redis caching to speed up product search queries and implements relational database models for user orders.
+
+6. Sources
+- https://www.latecomers.in/career-guide/backend-developer-india
+- https://staffoutsourcing.in/blog/hire-a-remote-backend-developer-from-india
+- https://academy.kspl.tech/skills
+
+===== 6. Missing target role =====
+Request: {"currentSkills":["JavaScript","Node.js","Express","MongoDB"],"experienceLevel":"Fresher","location":"India"}
+HTTP 400
+targetRole is required (text, at most 100 characters)
+
+===== 7. Skills are not a list =====
+Request: {"targetRole":"Backend Developer","currentSkills":"JavaScript","experienceLevel":"Fresher","location":"India"}
+HTTP 400
+currentSkills must be a list of texts (it can be empty)
+
+===== 8. Weeks are not a whole number =====
+Request: {"targetRole":"Backend Developer","currentSkills":["JavaScript","Node.js","Express","MongoDB"],"experienceLevel":"Fresher","location":"India","weeksAvailable":2.5}
+HTTP 400
+weeksAvailable must be a whole number from 1 to 12
+
