@@ -3,6 +3,7 @@
 | # | Assignment | Start | Test |
 |---|---|---|---|
 | 01 | [Customer Support Assistant](01-customer-support/README.md) | `npm run 01` | `npm run 01:test` |
+| 02 | [Interview Feedback System](02-interview-evaluator/README.md) | `npm run 02` | `npm run 02:test` |
 
 ## Setup
 
@@ -21,4 +22,4 @@ npm run 01
 | `GEMINI_MODEL` | The model, for example `gemini-3.5-flash-lite` |
 | `PORT` | Port of the server, 8082 by default |
 
-`.env` is ignored by Git. All assignments of this week share it.
+`.env` is ignored by Git. All assignments of this week share it, and they use the same port, so run one at a time.
